@@ -6,7 +6,7 @@ Welcome to Helios! A Nike.com clone!
 ## Helios Design Documents
 [Helios Live Site]()
 
-* [Feature List]()
+* [Feature List](https://github.com/joshua-lee-sf/helios/wiki/Feature-List)
 * [Schema]()
 * [State Shape]()
 * [Frontend Routes]()

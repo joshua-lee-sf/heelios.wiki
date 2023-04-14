@@ -1,6 +1,6 @@
 # Schema
 
-### ```Users```:
+### ```users```:
 | **column name** | **data type** | **details**|
 |-------------| ----------|--------|
 | ```id``` | bigint | not null, primary key|
@@ -15,15 +15,24 @@
 * index on ```email, unique: true```
 * index on ```session_token, unique: true```
 
-### ```Cart```:
+* ```has_many cart_items```
+* ```has_many address```
+* ```has_many orders```
+* ```has_many favorites```
+
+### ```cart_items```:
 | **column name**| **data type** | **details**|
 |-------------| ----------|--------|
 | ```id```| bigint| not null, primary key|
-| ```session_token``` | bigint | not null, indexed|
+| ``` product_id``` | bigint | not null, indexed, foreign key|
+| ``` user_id``` | bigint | not null, indexed, foreign key|
 
-#### Associations:
+* indexed on ```product_id, foreign_key: true```
+* indexed on ```user_id, foreign_key: true```
+* ```belongs_to user```
+* ```belongs_to product```
 
-### ```Addresses```:
+### ```address```:
 | **column name**| **data type** | **details**|
 |-------------| ----------|--------|
 | ```id```| bigint| not null, primary key|
@@ -38,7 +47,57 @@
 |```state```| string | not null|
 |```phone_number```| integer | not null|
 
-#### Associations
+* indexed on ```user_id, foreign_key: true```
+* ```belongs_to user```
 
-### 
+### ```products```
+| **column name**| **data type** | **details**|
+|-------------| ----------|--------|
+|```id```| bigint| not null, primary key|
+|```product_name```| string | not null|
+|```product_type```| string | not null|
+|```product_size```| string | not null|
+|```product_description```| text | not null|
+|```product_price```| float | not null |
+|```product_color```| string | |
+
+* ```has_many favorites```
+* ```has_many reviews```
+
+### ```reviews ```
+| **column name**| **data type** | **details**|
+|-------------| ----------|--------|
+| ```id ```| bigint | not null, primary key |
+| ```reviewer_id```| bigint | not null, foreign key|
+| ```product_id```| bigint | not null, foreign key|
+|```title``` | string | not null|
+|```rating``` | integer |not null, maximum value|
+
+* ```belongs_to product```
+
+
+### ```favorites```
+| **column name**| **data type** | **details**|
+|-------------| ----------|--------|
+| ```id ```| bigint | not null, primary key |
+| ```product_id```| bigint | not null, foreign key|
+| ```liker_id```| bigint| not null, foreign key|
+
+* ```belongs_to user```
+* ```belongs_to product```
+
+### ```orders```
+| **column name**| **data type** | **details**|
+|-------------| ----------|--------|
+| ```id ```| bigint | not null, primary key |
+| ```buyer_id```| bigint | not null|
+|```address_id```|bigint | not null|
+
+* ```belongs_to buyer```
+* ```belongs_to address```
+
+
+
+
+
 

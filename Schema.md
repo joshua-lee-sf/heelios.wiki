@@ -24,8 +24,8 @@
 | **column name**| **data type** | **details**|
 |-------------| ----------|--------|
 | ```id```| bigint| not null, primary key|
-| ``` product_id``` | bigint | not null, indexed, foreign key|
-| ``` user_id``` | bigint | not null, indexed, foreign key|
+| ```product_id``` | bigint | not null, indexed, foreign key|
+| ```user_id``` | bigint | not null, indexed, foreign key|
 
 * indexed on ```product_id, foreign_key: true```
 * indexed on ```user_id, foreign_key: true```
@@ -36,10 +36,10 @@
 | **column name**| **data type** | **details**|
 |-------------| ----------|--------|
 | ```id```| bigint| not null, primary key|
-| ``` user_id``` | bigint | not null, indexed, foreign key |
-| ``` first_name``` | string | not null |
-| ``` last_name``` | string | not null |
-|``` street_address```| string |not null|
+| ```user_id``` | bigint | not null, indexed, foreign key |
+| ```first_name``` | string | not null |
+| ```last_name``` | string | not null |
+|```street_address```| string |not null|
 |```apt_suite```| string| |
 |```city```| string | not null |
 |```zip_code```| integer | not null|
@@ -67,13 +67,15 @@
 ### ```reviews ```
 | **column name**| **data type** | **details**|
 |-------------| ----------|--------|
-| ```id ```| bigint | not null, primary key |
-| ```reviewer_id```| bigint | not null, foreign key|
+|```id ```| bigint | not null, primary key |
+|```reviewer_id```| bigint | not null, foreign key|
 | ```product_id```| bigint | not null, foreign key|
 |```title``` | string | not null|
-|```rating``` | integer |not null, maximum value|
+|```rating```| integer |not null, maximum value|
+|```review```| text | |
 
 * ```belongs_to product```
+* ```belongs_to reviewer```
 
 
 ### ```favorites```

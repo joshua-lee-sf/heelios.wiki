@@ -17,5 +17,25 @@
 | Column Name | Data Type | Details|
 |-------------| ----------|--------|
 | ```id```| bigint| not null, primary key|
-| ``` ``` | bigint | not null |
+| ```session_token``` | bigint | not null, indexed |
+
+### Associations:
+
+### ```Addresses```:
+| Column Name | Data Type | Details|
+|-------------| ----------|--------|
+| ```id```| bigint| not null, primary key|
+| ``` user_id``` | bigint | not null |
+| ``` first_name``` | string | not null |
+| ``` last_name``` | string | not null |
+|``` street_address```| string |not null|
+|```apt_suite```| string| |
+|```city```| string | not null |
+|```zip_code```| integer | not null|
+|```country/region```| string | not null|
+|```state```| string | not null|
+|```phone_number```| integer | not null|
+
+
+### 
 

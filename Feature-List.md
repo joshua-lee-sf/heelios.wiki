@@ -12,7 +12,7 @@ Nike.com is an e-commerce website that sells shoes, apparel, and accessories. Th
 ### 4. Carts (04/29/2023, 1 day)
 * Users will have to be able to purchase products from the website. 
 * Will have an order confirmation page, etc.
-### 5. Liking Products, "notify me", (04/30/2023, 1 day)
+### 5. Liking Products, Notifications (04/30/2023, 1 day)
 * Users are able to "like" products to come back to them at a later date
 * Create a "notify me" button to add notifications for limited releases
 ### 6. Launch Website (05/01/2023, 3 days)

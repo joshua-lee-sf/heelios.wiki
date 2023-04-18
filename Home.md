@@ -8,7 +8,7 @@ Welcome to Helios! A Nike.com clone!
 
 * [Feature List](https://github.com/joshua-lee-sf/helios/wiki/Feature-List)
 * [Schema](https://github.com/joshua-lee-sf/helios/wiki/Schema)
-* [State Shape]()
+* [State Shape](https://github.com/joshua-lee-sf/helios/wiki/State-Page)
 * [Frontend Routes]()
 * [Components]()
 * [Backend Routes]()

@@ -14,6 +14,10 @@
   * products index page
 * ```/product/:productId```
   * product show page
+* ```/product/:productId/reviews```
+  * product index reviews
+* ```product/:productId/reviews/:reviewId```
+  * product show review
 * ```/cart```
   * cart index page
 * ```/checkout```

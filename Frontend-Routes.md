@@ -16,3 +16,5 @@
   * product show page
 * ```/cart```
   * cart index page
+* ```/checkout```
+  * checkout form page

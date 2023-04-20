@@ -22,7 +22,7 @@
 
 ## Likes
 * ```POST /api/likes``` creates a like for a product ID
-* ```DELETE /api/likes``` deletes a like for a product
+* ```DELETE /api/likes/likeId``` deletes a like for a product
 
 ## Reviews
 * ```GET /api/products/:productId/reviews``` gets all reviews for a product

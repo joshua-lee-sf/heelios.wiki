@@ -17,7 +17,7 @@
       1: {
         id: 1
         userId: 1
-        products: [1,2,3,4]
+        productId: 1
       }
     },
     products: {

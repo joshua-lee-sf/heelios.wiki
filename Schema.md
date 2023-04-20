@@ -23,8 +23,8 @@
 | **column name**| **data type** | **details**|
 |-------------| ----------|--------|
 | ```id```| bigint| not null, primary key|
-| ```product_id``` | bigint | not null, indexed, foreign key|
-| ```user_id``` | bigint | not null, indexed, foreign key|
+| ```product_id``` | bigint | not null, indexed, foreign key: product_table|
+| ```user_id``` | bigint | not null, indexed, foreign key: user_table|
 |```quantity```| integer| not null|
 
 * indexed on ```product_id, foreign_key: true```
@@ -36,7 +36,7 @@
 | **column name**| **data type** | **details**|
 |-------------| ----------|--------|
 | ```id```| bigint| not null, primary key|
-| ```user_id``` | bigint | not null, indexed, foreign key |
+| ```user_id``` | bigint | not null, indexed, foreign key: users_table |
 | ```first_name``` | string | not null |
 | ```last_name``` | string | not null |
 |```street_address```| string |not null|
@@ -68,8 +68,8 @@
 | **column name**| **data type** | **details**|
 |-------------| ----------|--------|
 |```id ```| bigint | not null, primary key |
-|```reviewer_id```| bigint | not null, foreign key|
-| ```product_id```| bigint | not null, foreign key|
+|```reviewer_id```| bigint | not null, foreign key: users_table|
+| ```product_id```| bigint | not null, foreign key: products_table|
 |```title``` | string | not null|
 |```rating```| integer |not null, maximum value|
 |```review```| text | |
@@ -82,8 +82,8 @@
 | **column name**| **data type** | **details**|
 |-------------| ----------|--------|
 | ```id ```| bigint | not null, primary key |
-| ```product_id```| bigint | not null, foreign key|
-| ```favoritor_id```| bigint| not null, foreign key|
+| ```product_id```| bigint | not null, foreign key: products_table|
+| ```favoritor_id```| bigint| not null, foreign key: users_table|
 
 * ```belongs_to favoritor```
 * ```belongs_to product```
@@ -92,8 +92,8 @@
 | **column name**| **data type** | **details**|
 |-------------| ----------|--------|
 | ```id ```| bigint | not null, primary key |
-| ```buyer_id```| bigint | not null|
-|```address_id```|bigint | not null|
+| ```buyer_id```| bigint | not null, foreign_key: users_table|
+|```address_id```|bigint | not null, foreign_key: addresses_table|
 
 * ```belongs_to buyer```
 * ```belongs_to address```

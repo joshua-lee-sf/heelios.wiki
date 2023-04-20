@@ -25,7 +25,6 @@
 * ```DELETE /api/likes/likeId``` deletes a like for a product
 
 ## Reviews
-* ```GET /api/reviews``` gets all reviews for a product
 * ```POST /api/reviews``` creates a new review for a product
 * ```PATCH/PUT /api/reviews/:reviewId``` edits a new review for a product
 * ```DELETE /api/reviews/:reviewId``` deletes a specific review for a product

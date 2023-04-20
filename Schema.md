@@ -25,6 +25,7 @@
 | ```id```| bigint| not null, primary key|
 | ```product_id``` | bigint | not null, indexed, foreign key|
 | ```user_id``` | bigint | not null, indexed, foreign key|
+|```quantity```| integer| not null|
 
 * indexed on ```product_id, foreign_key: true```
 * indexed on ```user_id, foreign_key: true```
@@ -42,7 +43,7 @@
 |```apt_suite```| string| |
 |```city```| string | not null |
 |```zip_code```| integer | not null|
-|```country/region```| string | not null|
+|```country```| string | not null|
 |```state```| string | not null|
 |```phone_number```| integer | not null|
 
@@ -82,9 +83,9 @@
 |-------------| ----------|--------|
 | ```id ```| bigint | not null, primary key |
 | ```product_id```| bigint | not null, foreign key|
-| ```liker_id```| bigint| not null, foreign key|
+| ```favoritor_id```| bigint| not null, foreign key|
 
-* ```belongs_to user```
+* ```belongs_to favoritor```
 * ```belongs_to product```
 
 ### ```orders```

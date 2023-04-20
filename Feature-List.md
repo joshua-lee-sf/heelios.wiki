@@ -16,9 +16,7 @@ Nike.com is an e-commerce website that sells shoes, apparel, and accessories. Th
 * Users are able to "like" products to come back to them at a later date
 * Create a "notify me" button to add notifications for limited releases
 ### 6. Product Review (04/30/2023, 1 day)
-* Will be another route on the page for just limited releases, might be biting off more than I can chew here
-* Users will be able to enter a raffle at a certain time
-* Users will be notified if they won the opportunity to purchase shoes a few minutes after entering raffle
+* Each user will be able to leave a review for a specific item
 ### 7. Dashboard and Profile (05/01/2023, 1 days)
 * Users will be able to personalize their User Profile
 * Look at previous orders, get them ready for returns etc.

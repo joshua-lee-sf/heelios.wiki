@@ -9,7 +9,7 @@ Nike.com is an e-commerce website that sells shoes, apparel, and accessories. Th
 ### 3. Shoes/Products/Product Seeding (04/26/2023, 2 days)
 * Since this is an e-commerce website, we need products. Products will be taken from Nike.com and added into database. 
 * Users will be able to sort products, search for products
-### 4. Carts (04/28/2023, 1 day)
+### 4. Cart Items (04/28/2023, 1 day)
 * Users will have to be able to purchase products from the website. 
 * Will have an order confirmation page, etc.
 ### 5. Product Favoriting (04/29/2023, 1 day)

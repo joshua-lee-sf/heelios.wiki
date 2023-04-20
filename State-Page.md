@@ -2,53 +2,87 @@
 {
   entities: {
     users: {
-      1: {
+      1:{
         id: 1,
-        email: "alextrebec@trebec.com"
+        email: "philKnight@helios.com",
+        sessionToken: "token1"
       },
       2: {
         id: 2,
-        email: "phillovesnike@phil.com"
+        email: "johndonahoe@helios.com",
+        sessionToken: "token2"
       }
-    }
-    addresses: {
+    },
+    cartItems: {
       1: {
-        user_id: 1
-        firstName: "Alex",
-        lastName: "Trebec",
-        streetAddress: "5905 Wilshire Blvd",
-        aptSuite: , 
-        city: "Los Angeles", 
-        zipCode:90036,
-        countryRegion: "US",
-        state: "CA",
-        phoneNumber: 12456789031
-      },
-      2: {
-        user_id: 2
-        firstName: "Phil",
-        lastName: "Knight",
-        streetAddress: "611 SW Kingston Ave", 
-        aptSuite: ,
-        City: "Portland" ,
-        zipCode: 97205,
-        countryRegion: "US",
-        state: "OR",
-        phoneNumber: 12456789065,
+        id: 1
+        userId: 1
+        products: [1,2,3,4]
       }
     },
     products: {
       1: {
-        id: 1
+        id: 1,
         productName: "Nike Air Max 90",
         productType: "shoe",
-        productSizes: "4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13"
-        productDescription: "Keeping it real, the Air Max Pulse pulls inspiration from the London music scene, bringing an underground touch to the iconic Air Max line. Its textile-wrapped midsole and vacuum-sealed accents keep ‘em looking fresh and clean, while colors inspired by the London music scene give your look the edge. Point-loaded Air cushioning—revamped from the incredibly plush Air Max 270—delivers better bounce, helping you push past your limits.",
-        productPrice: 150,
-        productColor: "Phantom/High Voltage/White/Reflective Silver"
-        gender: "men"
+        productGender: "men",
+        productSize: '4,5,5.5,6,6.5,7,7.7,8',
+        productDescription: "great shoe",
+        productPrice: 150.00,
+        productColor: 'white'
       }
-    }
+      2:{
+        id: 2,
+        productName: "Nike Air Max 1",
+        productType: "shoe",
+        productGender: "women",
+        productSize: '4,5,5.5,6,6.5,7,7.7,8',
+        productDescription: "fire shoe",
+        productPrice: 100.00,
+        productColor: 'grey'
+      }
+      3: {
+        id: 3,
+        productName: "Nike Joggers",
+        productType: "apparel",
+        productGender: "men",
+        productSize: 'small, medium, large',
+        productDescription: " warm pants",
+        productPrice: 80.00,
+        productColor: 'black'
+      }
+    },
+    productFavorites: {
+      1:{
+        id: 1,
+        productId: 3,
+        favoritorId: 2,
+      },
+      2:{
+        id: 2,
+        productId: 4,
+        favoritorId: 1,
+      }
+    },
+    productReviews:{
+      1:{
+        id: 1,
+        reviewerId: 2,
+        productId: 3,
+        title: 'Nice',
+        rating: 4,
+        review: 'great'
+      }
+    },
+    ui: {
+      loading: false,
+      modal: false
+    },
+    errors: {
+      login: ['Incorrect username/pasword combination']
+      accountCreation: ['username, email, or password cannot be blank']
+    },
+    session: { currentUserId: 25 },
   }
 }
 ```
